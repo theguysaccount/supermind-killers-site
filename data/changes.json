@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "added": 3,
+  "app": "pinterest",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "teen",
+  "excerpts": [
+   "Your default profile visibility settings depend on your age, your location, and the type of account you have.",
+   "Can choose to make their profile public depending on location.",
+   "If you're over 16, you can choose to make your profile public in your settings depending on your location."
+  ],
+  "id": "2026-12-04-pinterest-teen",
+  "quotes_checked": 8,
+  "quotes_missing": [],
+  "removed": 3,
+  "title": "Teen safety options (Pinterest Help)",
+  "url": "https://help.pinterest.com/en/article/teen-safety-options",
+  "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "snapchat",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-04",
+  "detected": "2026-12-04",
+  "doc": "safety",
+  "excerpts": [
+   "This Public Profile was created to increase digital literacy and educate Snapchatters about safety and privacy tips and tricks."
+  ],
+  "id": "2026-12-04-snapchat-safety",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Snap Safety Center",
+  "url": "https://values.snap.com/safety/safety-center",
+  "via": "direct"
+ }
+]
