@@ -38,5 +38,46 @@
   "title": "Snap Safety Center",
   "url": "https://values.snap.com/safety/safety-center",
   "via": "direct"
+ },
+ {
+  "added": 4,
+  "app": "x",
+  "archive_url": "https://web.archive.org/web/20261206174239/https://help.x.com/en/using-x/direct-messages",
+  "capture": "20261206174239",
+  "date": "2026-12-06",
+  "detected": "2026-12-08",
+  "doc": "dms",
+  "excerpts": [
+   "Hold down on the conversation you want to keep at the top of your DM inbox.",
+   "To remove a conversation from your Pinned Conversations list, hold down and tap the pin icon again.",
+   "Go to the conversation you want to keep at the top of your DM inbox and tap or click on the more icon.",
+   "To remove a conversation from your Pinned Conversations list, tap or click on the more icon to unpin the conversation."
+  ],
+  "id": "2026-12-06-x-dms",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "How to use Direct Messages",
+  "url": "https://help.x.com/en/using-x/direct-messages",
+  "via": "wayback"
+ },
+ {
+  "added": 1,
+  "app": "x",
+  "archive_url": "https://web.archive.org/web/20261202025707/https://help.x.com/en/using-x/x-timeline",
+  "capture": "20261202025707",
+  "date": "2026-12-02",
+  "detected": "2026-12-08",
+  "doc": "timeline",
+  "excerpts": [
+   "When ranking a reply higher, we consider factors such as if the original post author has replied, if a reply is from someone you follow, or if the person is an >x< Premium subscriber or a subscriber to a Plus, Premium, Super, or Ultra plan on The X Subscription."
+  ],
+  "id": "2026-12-02-x-timeline",
+  "quotes_checked": 2,
+  "quotes_missing": [],
+  "removed": 0,
+  "title": "About your For you timeline",
+  "url": "https://help.x.com/en/using-x/x-timeline",
+  "via": "wayback"
  }
 ]
