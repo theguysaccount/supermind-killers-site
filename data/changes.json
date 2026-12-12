@@ -79,5 +79,24 @@
   "title": "About your For you timeline",
   "url": "https://help.x.com/en/using-x/x-timeline",
   "via": "wayback"
+ },
+ {
+  "added": 1,
+  "app": "instagram",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-12",
+  "detected": "2026-12-12",
+  "doc": "teen-accounts",
+  "excerpts": [
+   "Close Friends Only: Aneet Padda & Ahaan Panday"
+  ],
+  "id": "2026-12-12-instagram-teen-accounts",
+  "quotes_checked": 8,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Introducing Instagram Teen Accounts",
+  "url": "https://about.instagram.com/blog/announcements/instagram-teen-accounts",
+  "via": "direct"
  }
 ]
