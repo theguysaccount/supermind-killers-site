@@ -98,5 +98,67 @@
   "title": "Introducing Instagram Teen Accounts",
   "url": "https://about.instagram.com/blog/announcements/instagram-teen-accounts",
   "via": "direct"
+ },
+ {
+  "added": 1,
+  "app": "instagram",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-16",
+  "detected": "2026-12-16",
+  "doc": "feed-ranking",
+  "excerpts": [
+   "A lightweight model is run to select approximately 500 of the most relevant posts."
+  ],
+  "id": "2026-12-16-instagram-feed-ranking",
+  "quotes_checked": 3,
+  "quotes_missing": [],
+  "removed": 1,
+  "title": "Instagram Feed AI system (Meta Transparency Center)",
+  "url": "https://transparency.meta.com/features/explaining-ranking/ig-feed/",
+  "via": "direct"
+ },
+ {
+  "added": 6,
+  "app": "tiktok",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-16",
+  "detected": "2026-12-16",
+  "doc": "guide",
+  "excerpts": [
+   "When you set a screen time limit with Family Pairing, your teen needs to ask you for a unique passcode to keep using TikTok after the limit is up.",
+   "TikTok will filter out posts that contain the keywords that you choose.",
+   "Watch a sample of content from creators your teen follows.",
+   "See a weekly recap of your teen's public posts and their view counts, then customize or fully disable comments."
+  ],
+  "id": "2026-12-16-tiktok-guide",
+  "quotes_checked": 9,
+  "quotes_missing": [],
+  "removed": 5,
+  "title": "TikTok Guardian's Guide",
+  "url": "https://www.tiktok.com/safety/en/guardians-guide/",
+  "via": "direct"
+ },
+ {
+  "added": 3,
+  "app": "youtube",
+  "archive_url": "",
+  "capture": "",
+  "date": "2026-12-16",
+  "detected": "2026-12-16",
+  "doc": "recs",
+  "excerpts": [
+   "This appears when you're watching a video and suggests additional content based on what you're currently watching, alongside other videos that we think you'll like.",
+   "Information panels on the video Watch page make it easier for users to assess an organization's background.",
+   "Managing recommendations & search results"
+  ],
+  "id": "2026-12-16-youtube-recs",
+  "quotes_checked": 1,
+  "quotes_missing": [],
+  "removed": 4,
+  "title": "How YouTube Works: Recommendations",
+  "url": "https://www.youtube.com/howyoutubeworks/product-features/recommendations/",
+  "via": "direct"
  }
 ]

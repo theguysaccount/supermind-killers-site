@@ -1,12 +1,13 @@
 {
- "checked": "2026-12-12T01:56:59Z",
+ "checked": "2026-12-16T03:56:42Z",
  "docs": {
   "instagram/feed-ranking": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:52:02Z",
+   "changed": "2026-12-16",
+   "checked": "2026-12-16T03:54:08Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:02Z",
+   "last_ok": "2026-12-16T03:54:08Z",
    "note": "",
    "status": "ok",
    "url": "https://transparency.meta.com/features/explaining-ranking/ig-feed/",
@@ -17,9 +18,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-12",
-   "checked": "2026-12-12T01:51:59Z",
+   "checked": "2026-12-16T03:54:05Z",
    "error": "",
-   "last_ok": "2026-12-12T01:51:59Z",
+   "last_ok": "2026-12-16T03:54:05Z",
    "note": "",
    "status": "ok",
    "url": "https://about.instagram.com/blog/announcements/instagram-teen-accounts",
@@ -30,9 +31,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-04",
-   "checked": "2026-12-12T01:52:05Z",
+   "checked": "2026-12-16T03:54:11Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:05Z",
+   "last_ok": "2026-12-16T03:54:11Z",
    "note": "",
    "status": "ok",
    "url": "https://help.pinterest.com/en/article/teen-safety-options",
@@ -42,9 +43,9 @@
   "snapchat/help": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:52:12Z",
+   "checked": "2026-12-16T03:54:18Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:12Z",
+   "last_ok": "2026-12-16T03:54:18Z",
    "note": "",
    "status": "ok",
    "url": "https://help.snapchat.com/hc/en-us/articles/7012304746644",
@@ -54,9 +55,9 @@
   "snapchat/parents": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:52:08Z",
+   "checked": "2026-12-16T03:54:14Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:08Z",
+   "last_ok": "2026-12-16T03:54:14Z",
    "note": "",
    "status": "ok",
    "url": "https://parents.snapchat.com/",
@@ -67,9 +68,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-04",
-   "checked": "2026-12-12T01:52:10Z",
+   "checked": "2026-12-16T03:54:16Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:10Z",
+   "last_ok": "2026-12-16T03:54:16Z",
    "note": "",
    "status": "ok",
    "url": "https://values.snap.com/safety/safety-center",
@@ -79,21 +80,22 @@
   "tiktok/guide": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:52:17Z",
+   "changed": "2026-12-16",
+   "checked": "2026-12-16T03:54:23Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:17Z",
+   "last_ok": "2026-12-16T03:54:23Z",
    "note": "",
    "status": "ok",
    "url": "https://www.tiktok.com/safety/en/guardians-guide/",
    "via": "direct",
-   "words": 1182
+   "words": 1199
   },
   "tiktok/recs": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:52:23Z",
+   "checked": "2026-12-16T03:54:35Z",
    "error": "",
-   "last_ok": "2026-12-12T01:52:23Z",
+   "last_ok": "2026-12-16T03:54:35Z",
    "note": "",
    "status": "ok",
    "url": "https://www.tiktok.com/transparency/en/recommendation-system/",
@@ -104,7 +106,7 @@
    "archive_url": "https://web.archive.org/web/20261206174239/https://help.x.com/en/using-x/direct-messages",
    "capture": "20261206174239",
    "changed": "2026-12-06",
-   "checked": "2026-12-12T01:52:34Z",
+   "checked": "2026-12-16T03:54:50Z",
    "error": "",
    "last_ok": "2026-12-06T17:42:39Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
@@ -116,7 +118,7 @@
   "x/posts": {
    "archive_url": "https://web.archive.org/web/20261205013720/https://help.x.com/en/safety-and-security/public-and-protected-posts",
    "capture": "20261205013720",
-   "checked": "2026-12-12T01:52:26Z",
+   "checked": "2026-12-16T03:54:39Z",
    "error": "",
    "last_ok": "2026-12-05T01:37:20Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
@@ -129,7 +131,7 @@
    "archive_url": "https://web.archive.org/web/20261202025707/https://help.x.com/en/using-x/x-timeline",
    "capture": "20261202025707",
    "changed": "2026-12-02",
-   "checked": "2026-12-12T01:52:41Z",
+   "checked": "2026-12-16T03:55:00Z",
    "error": "",
    "last_ok": "2026-12-02T02:57:07Z",
    "note": "the live page refuses automated readers (HTTP 403); showing the last good read",
@@ -141,9 +143,9 @@
   "youtube/autoplay": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:56:51Z",
+   "checked": "2026-12-16T03:56:34Z",
    "error": "",
-   "last_ok": "2026-12-12T01:56:51Z",
+   "last_ok": "2026-12-16T03:56:34Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/youtube/answer/6327615?hl=en",
@@ -153,9 +155,9 @@
   "youtube/history": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:56:53Z",
+   "checked": "2026-12-16T03:56:36Z",
    "error": "",
-   "last_ok": "2026-12-12T01:56:53Z",
+   "last_ok": "2026-12-16T03:56:36Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/youtube/answer/95725?hl=en",
@@ -165,9 +167,9 @@
   "youtube/parents": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:56:46Z",
+   "checked": "2026-12-16T03:56:30Z",
    "error": "",
-   "last_ok": "2026-12-12T01:56:46Z",
+   "last_ok": "2026-12-16T03:56:30Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/youtube/answer/2802272?hl=en",
@@ -177,21 +179,22 @@
   "youtube/recs": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:56:55Z",
+   "changed": "2026-12-16",
+   "checked": "2026-12-16T03:56:38Z",
    "error": "",
-   "last_ok": "2026-12-12T01:56:55Z",
+   "last_ok": "2026-12-16T03:56:38Z",
    "note": "",
    "status": "ok",
    "url": "https://www.youtube.com/howyoutubeworks/product-features/recommendations/",
    "via": "direct",
-   "words": 873
+   "words": 595
   },
   "youtube/video-privacy": {
    "archive_url": "",
    "capture": "",
-   "checked": "2026-12-12T01:56:49Z",
+   "checked": "2026-12-16T03:56:32Z",
    "error": "",
-   "last_ok": "2026-12-12T01:56:49Z",
+   "last_ok": "2026-12-16T03:56:32Z",
    "note": "",
    "status": "ok",
    "url": "https://support.google.com/youtube/answer/157177?hl=en",
@@ -199,73 +202,73 @@
    "words": 579
   }
  },
- "last_run_ok": "2026-12-12T01:56:59Z",
+ "last_run_ok": "2026-12-16T03:56:42Z",
  "quotes": {
   "0cbec09a8a63ce": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "0e763516bdcae8": {
    "app": "snapchat",
    "doc": "help",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "1eeef6b989f03d": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "31bb4f0ec98e42": {
    "app": "instagram",
    "doc": "feed-ranking",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "3aeeb8808f449f": {
    "app": "youtube",
    "doc": "history",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "3f90a2013646c0": {
    "app": "tiktok",
    "doc": "recs",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "4191a78ef5110d": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "429155a3b95119": {
    "app": "snapchat",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "432b8285cab3cb": {
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "436df63971d039": {
    "app": "tiktok",
    "doc": "recs",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "43d1987bce2385": {
    "app": "youtube",
    "doc": "video-privacy",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "452c91786ced8e": {
    "app": "x",
@@ -277,13 +280,13 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "487d089238c391": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "48cbea0888c65a": {
    "app": "x",
@@ -295,61 +298,61 @@
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "521dbf1cda6443": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "5934b7c72fccb4": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "59dd1e9f63e47a": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "5bfce74ca99bc3": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "622c144c9349ae": {
    "app": "snapchat",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "64be52a179f744": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "64cf56c4998a50": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "67062d55398d45": {
    "app": "youtube",
    "doc": "autoplay",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "6f63e1334b2d30": {
    "app": "instagram",
    "doc": "feed-ranking",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "808f25170ec42c": {
    "app": "x",
@@ -361,145 +364,145 @@
    "app": "snapchat",
    "doc": "safety",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "83cd432853c6f0": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "8579e09f62d8f6": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "898802dd74ec01": {
    "app": "youtube",
    "doc": "autoplay",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "9046a22e0d00f3": {
    "app": "snapchat",
    "doc": "safety",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "94dc28afb7f5e6": {
    "app": "snapchat",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "9ae1643fdcf61a": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "9b24a414b6c33a": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "a24bdd1ec67ac1": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "a39f102570ff3f": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "a83dbb92c02dbd": {
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "a915a564365dc6": {
    "app": "snapchat",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "ae31272f6cf535": {
    "app": "snapchat",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "b1946eb6cf2efd": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "b5a9572bc336c1": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "b5f99bb2678285": {
    "app": "instagram",
    "doc": "feed-ranking",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "bb9b84db323ae8": {
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "bde9dc25ba2f36": {
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "c15518452bf827": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "c512490a534a99": {
    "app": "youtube",
    "doc": "recs",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "cc8ea80a9d65ca": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "ce262ce1d542c9": {
    "app": "instagram",
    "doc": "teen-accounts",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "cf2fac520efe2f": {
    "app": "tiktok",
    "doc": "guide",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "d0d8802c09e248": {
    "app": "youtube",
    "doc": "autoplay",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "e168100476a4c8": {
    "app": "x",
@@ -517,31 +520,31 @@
    "app": "tiktok",
    "doc": "recs",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "e966f250c8e1e4": {
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "efe96258d8ce81": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "f4e5edb0746cb7": {
    "app": "youtube",
    "doc": "parents",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   },
   "f715c67ca40ee8": {
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-12"
+   "last_found": "2026-12-16"
   }
  }
 }
