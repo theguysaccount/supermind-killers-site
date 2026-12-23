@@ -31,9 +31,9 @@
    "archive_url": "",
    "capture": "",
    "changed": "2026-12-04",
-   "checked": "2026-12-22T16:05:43Z",
+   "checked": "2026-12-23T16:50:00Z",
    "error": "",
-   "last_ok": "2026-12-22T16:05:43Z",
+   "last_ok": "2026-12-23T16:50:00Z",
    "note": "",
    "status": "ok",
    "url": "https://help.pinterest.com/en/article/teen-safety-options",
@@ -220,7 +220,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "31bb4f0ec98e42": {
    "app": "instagram",
@@ -280,7 +280,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "487d089238c391": {
    "app": "tiktok",
@@ -322,7 +322,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "622c144c9349ae": {
    "app": "snapchat",
@@ -340,7 +340,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "67062d55398d45": {
    "app": "youtube",
@@ -377,6 +377,12 @@
    "doc": "teen-accounts",
    "found": true,
    "last_found": "2026-12-22"
+  },
+  "872b8b99173a11": {
+   "app": "pinterest",
+   "doc": "teen",
+   "found": true,
+   "last_found": "2026-12-23"
   },
   "898802dd74ec01": {
    "app": "youtube",
@@ -442,7 +448,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "b5a9572bc336c1": {
    "app": "instagram",
@@ -472,7 +478,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "c512490a534a99": {
    "app": "youtube",
@@ -532,7 +538,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   },
   "f4e5edb0746cb7": {
    "app": "youtube",
@@ -544,7 +550,7 @@
    "app": "pinterest",
    "doc": "teen",
    "found": true,
-   "last_found": "2026-12-22"
+   "last_found": "2026-12-23"
   }
  }
 }

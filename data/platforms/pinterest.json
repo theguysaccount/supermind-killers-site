@@ -3,7 +3,7 @@
  "name": "Pinterest",
  "maker": "Pinterest",
  "kind": "Visual discovery platform",
- "reviewed": "2026-11-22",
+ "reviewed": "2026-12-23",
  "scope": "Pinterest for teens, as described in Pinterest's teen safety help article.",
  "documents": {
   "teen": {
@@ -14,11 +14,15 @@
  "answers": {
   "teen_private": {
    "answer": "default",
-   "summary": "Pinterest says profiles of users under 18 are private.",
+   "summary": "Pinterest says profiles of users under 18 are private, and that users over 16 can choose to make theirs public, depending on their location.",
    "evidence": [
     {
      "doc": "teen",
      "quote": "If you’re under 18, your profile will be private."
+    },
+    {
+     "doc": "teen",
+     "quote": "If you're over 16, you can choose to make your profile public in your settings depending on your location."
     }
    ]
   },
