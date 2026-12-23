@@ -11,6 +11,7 @@ import shutil
 import tempfile
 import unittest
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from urllib.parse import urljoin, urlsplit
 
 from pipeline import build as B
@@ -146,6 +147,49 @@ class StateDependentBuild(unittest.TestCase):
             self.assertNotIn('class="flag"', p)
         finally:
             b.close()
+
+    def build_with_dates(self, published, reviewed):
+        """Build with these dates on the first platform; return its page, its Article data, its feed item and its sitemap date."""
+        slug = self.app["slug"]
+        app = {k: x for k, x in self.app.items() if k != "published"}
+        app["reviewed"] = reviewed
+        if published:
+            app["published"] = published
+        with open(os.path.join(self.data, "platforms", slug + ".json"), "w", encoding="utf-8") as f:
+            json.dump(app, f)
+        b = Built(self.data)
+        try:
+            p = b.page(f"platforms/{slug}/index.html")
+            blocks = [json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', p, re.S)]
+            article = next(x for x in blocks if x["@type"] == "Article")
+            items = [i for i in ET.fromstring(b.page("feed.xml")).findall("./channel/item")
+                     if i.findtext("guid").startswith(f"published-{slug}-")]
+            self.assertEqual(len(items), 1)
+            lastmod = re.search(rf"/platforms/{slug}/</loc><lastmod>([^<]+)", b.page("sitemap.xml")).group(1)
+            return p, article, items[0], lastmod
+        finally:
+            b.close()
+
+    def test_a_re_review_does_not_move_the_publication_date(self):
+        p, article, item, lastmod = self.build_with_dates("2026-01-05", "2026-02-09")
+        with self.subTest("page text"):
+            self.assertIn(f"Page first published {B.tday('2026-01-05')}", p)
+            self.assertIn(f"Reviewed {B.tday('2026-02-09')}", p)
+        with self.subTest("datePublished"):
+            self.assertEqual(article["datePublished"], "2026-01-05")
+        with self.subTest("feed id"):
+            self.assertEqual(item.findtext("guid"), f"published-{self.app['slug']}-2026-01-05")
+        with self.subTest("feed date"):
+            self.assertEqual(parsedate_to_datetime(item.findtext("pubDate")).date().isoformat(), "2026-01-05")
+        with self.subTest("dates that follow the review"):
+            self.assertEqual(article["dateModified"], "2026-02-09")
+            self.assertEqual(lastmod, "2026-02-09")
+
+    def test_publication_date_falls_back_to_reviewed(self):
+        p, article, item, _lastmod = self.build_with_dates(None, "2026-02-09")
+        self.assertIn(f"Page first published {B.tday('2026-02-09')}", p)
+        self.assertEqual(article["datePublished"], "2026-02-09")
+        self.assertEqual(item.findtext("guid"), f"published-{self.app['slug']}-2026-02-09")
 
     def test_flags_for_changes_missing_quotes_and_unread_documents(self):
         slug = self.app["slug"]

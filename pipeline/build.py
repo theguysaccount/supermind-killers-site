@@ -64,6 +64,11 @@ def capture_day(stamp: str) -> str:
 # ---------------------------------------------------------------------------------------------
 # The view model: everything a page needs, computed once from the data files.
 
+def first_published(app: dict) -> str:
+    """The day the page first went live. A re-review moves `reviewed`, never this."""
+    return app.get("published") or app["reviewed"]
+
+
 class Ctx:
     def __init__(self, data: str, site_url: str, repo: str, now: dt.datetime, env: dict):
         self.data = data
@@ -425,7 +430,7 @@ def page_app(ctx: Ctx, v: dict) -> str:
                     "acceptedAnswer": {"@type": "Answer", "text": o["summary"] + " " + " ".join(o["steps"])}})
     modified = max([app["reviewed"]] + [c["date"] for c in v["events"]])
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": f"{name} default settings for teens",
-           "description": desc, "datePublished": app["reviewed"], "dateModified": modified,
+           "description": desc, "datePublished": first_published(app), "dateModified": modified,
            "mainEntityOfPage": ctx.url(path), "image": ctx.url(f"og/{v['slug']}.png"),
            "author": {"@type": "Organization", "name": BRAND, "url": ctx.url("")},
            "publisher": {"@type": "Organization", "name": BRAND, "url": ctx.url("")},
@@ -459,7 +464,7 @@ def page_app(ctx: Ctx, v: dict) -> str:
 </section>
 <section class="section" id="changes"><h2>Change history</h2>
 {f'<ul>{ev_rows}</ul>' if ev_rows else '<p>No change to these documents has been detected since monitoring began.</p>'}
-<p class="small">Page first published {tday(app['reviewed'])}. <a href="{pre}changes/">All changes</a> · <a href="{pre}feed.xml">RSS</a></p>
+<p class="small">Page first published {tday(first_published(app))}. <a href="{pre}changes/">All changes</a> · <a href="{pre}feed.xml">RSS</a></p>
 </section>
 <section class="section" id="embed"><h2>Embed this summary</h2>
 <p><img src="{pre}embed/{v['slug']}.svg" alt="{E(alt)}" height="20"></p>
@@ -524,7 +529,8 @@ def events_list(ctx: Ctx, pre: str) -> list:
                     "title": f"{names[c['app']]}: “{c['title']}” changed",
                     "link": f"platforms/{c['app']}/#changes", "html": html_body})
     for v in ctx.apps:
-        out.append({"date": v["app"]["reviewed"], "id": f"published-{v['slug']}-{v['app']['reviewed']}", "kind": "published",
+        published = first_published(v["app"])
+        out.append({"date": published, "id": f"published-{v['slug']}-{published}", "kind": "published",
                     "app": v["slug"], "title": f"Page published: {v['name']}", "link": f"platforms/{v['slug']}/",
                     "html": f"<p>{E(v['name'])} ({E(v['maker'])}): {v['points']} of {v['max']} defaults and controls documented, "
                             f"with {v['quote_count']} quoted passages.</p>"})

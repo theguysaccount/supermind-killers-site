@@ -55,6 +55,8 @@ class AppTests(unittest.TestCase):
                 for key in ("name", "maker", "kind", "scope", "reviewed", "documents", "answers"):
                     self.assertTrue(app.get(key), f"needs {key}")
                 self.assertLessEqual(dt.date.fromisoformat(app["reviewed"]), today)
+                if "published" in app:
+                    self.assertLessEqual(dt.date.fromisoformat(app["published"]), dt.date.fromisoformat(app["reviewed"]))
                 for doc_id, doc in app["documents"].items():
                     self.assertRegex(doc_id, r"^[a-z0-9-]+$")
                     self.assertTrue(doc["url"].startswith("https://"), doc_id)
