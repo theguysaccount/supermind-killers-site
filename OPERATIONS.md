@@ -40,6 +40,20 @@ Schedule check at launch: on 22 Nov 2026 the weekly self-test and the documentat
 
 The tests reject loaded words in our own prose (addictive, harmful, dangerous, toxic, manipulative and so on). Summaries say what a platform *says*. Pages describe products, never people.
 
+## Reviewing from outside the United States
+
+The pages here describe the US version of each source. Before you read a source, check where your machine reaches the web from:
+
+```
+curl -s https://www.cloudflare.com/cdn-cgi/trace | sed -n 's/^loc=//p'
+```
+
+If the answer is not `US`:
+
+- Never run `pipeline.check` without `--offline`. It would save another country's version of each page as the record.
+- Treat every page you read as possibly a different version from the one this site describes.
+- After you push, start the check on GitHub with `gh workflow run check.yml`. It reads from the US or does nothing, and its log says which. If it ran outside the US, start it again. When a US run has finished, confirm that it found every quote, and take back any quote it did not find.
+
 ## Keys Jack can turn later
 
 ### 1. Custom domain (the domain rollout session's job)
